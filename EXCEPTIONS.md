@@ -8,6 +8,7 @@ Measured on the concatenated stereo files of the live repo, EBU R128 integrated,
 |---|---|---|---|---|
 | 002 Al-Baqarah | -17.20 | -17.10 | -1.4 dBTP | 0.4 dB of headroom; raising it further would push the peak past -1.0 |
 | 003 Al-Imran | -17.60 | -18.10 | -1.2 dBTP | 0.2 dB of headroom. The number cannot improve without limiting, so it stays as it is; do not chase it |
+| 004 An-Nisa | -17.40 | -17.80 | -1.3 dBTP | 0.3 dB of headroom; peak-bound |
 | 005 Al-Ma'idah | -18.00 | -18.40 | -1.5 dBTP | 0.5 dB of headroom; peak-bound |
 
 ## Master repeats (in the official radio recording itself - shipped as recorded, not edited)
