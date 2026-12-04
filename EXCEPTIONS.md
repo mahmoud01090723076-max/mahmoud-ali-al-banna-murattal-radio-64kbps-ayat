@@ -13,6 +13,7 @@ Measured on the concatenated stereo files of the live repo, EBU R128 integrated,
 | 006 Al-An'am | -18.00 | -18.50 | -1.1 dBTP | 0.1 dB of headroom; peak-bound |
 | 007 Al-A'raf | -18.10 | -18.10 | -1.4 dBTP | 0.4 dB of headroom; peak-bound |
 | 009 At-Tawbah | -19.20 | -19.20 | -1.3 dBTP | 0.3 dB of headroom. Reaching -16.0 needs 3.2 dB and would put the peak near +1.9; it stays |
+| 011 Hud | -19.00 | -19.00 | -1.6 dBTP | 0.6 dB of headroom. Reaching -16.0 needs 3.0 dB and would put the peak near +1.4; it stays |
 
 ## Master repeats (in the official radio recording itself - shipped as recorded, not edited)
 
