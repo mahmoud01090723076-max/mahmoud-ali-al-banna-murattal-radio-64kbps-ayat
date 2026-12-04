@@ -12,12 +12,14 @@ Measured on the concatenated stereo files of the live repo, EBU R128 integrated,
 | 005 Al-Ma'idah | -18.00 | -18.40 | -1.5 dBTP | 0.5 dB of headroom; peak-bound |
 | 006 Al-An'am | -18.00 | -18.50 | -1.1 dBTP | 0.1 dB of headroom; peak-bound |
 | 007 Al-A'raf | -18.10 | -18.10 | -1.4 dBTP | 0.4 dB of headroom; peak-bound |
+| 009 At-Tawbah | -19.20 | -19.20 | -1.3 dBTP | 0.3 dB of headroom. Reaching -16.0 needs 3.2 dB and would put the peak near +1.9; it stays |
 
 ## Master repeats (in the official radio recording itself - shipped as recorded, not edited)
 
 | file | what repeats | master timings |
 |---|---|---|
 | 002090.mp3 | "أن ينزل الله من فضله على من يشاء" said twice; the reciter pauses and repeats it before continuing "من عباده فباءوا بغضب" | first pass ends 436.6 s, repeat runs 438.6-453.6 s in part 11257521 (file starts at 416.61 s in that part) |
+| 009037.mp3 | "يحلونه عاما ويحرمونه عاما ليواطئوا عدة ما حرم الله" said twice, the reciter's own repeat before he carries on "فيحلوا ما حرم الله" | first pass 882.06-890.46 s, repeat 893.48-902.54 s in part 11257526 (file starts at 871.12 s in that part); ayah is complete through "والله لا يهدي القوم الكافرين" |
 
 ## Content fixes applied
 
