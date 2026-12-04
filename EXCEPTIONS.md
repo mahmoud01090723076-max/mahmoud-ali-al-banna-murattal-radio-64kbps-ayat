@@ -11,6 +11,7 @@ Measured on the concatenated stereo files of the live repo, EBU R128 integrated,
 | 004 An-Nisa | -17.40 | -17.80 | -1.3 dBTP | 0.3 dB of headroom; peak-bound |
 | 005 Al-Ma'idah | -18.00 | -18.40 | -1.5 dBTP | 0.5 dB of headroom; peak-bound |
 | 006 Al-An'am | -18.00 | -18.50 | -1.1 dBTP | 0.1 dB of headroom; peak-bound |
+| 007 Al-A'raf | -18.10 | -18.10 | -1.4 dBTP | 0.4 dB of headroom; peak-bound |
 
 ## Master repeats (in the official radio recording itself - shipped as recorded, not edited)
 
@@ -27,3 +28,5 @@ Measured on the concatenated stereo files of the live repo, EBU R128 integrated,
 | 002196.mp3 | truncated after "أو صدقة": 30 of the ayah's 73 words | re-cut from the radio master (11257548), 77.01 s, ends "أن الله شديد العقاب" |
 | 64k 002228, 002229, 002231, 002232, 002233 | truncated at 262144 bytes (32.74 s) | rebuilt from their 128k copies, durations now match |
 | 006013.mp3 | ayah 13 ended at "وهو السميع", last word "العليم" cut off (5.98 s) | re-cut from the radio master (11257522, 209.00-216.95 s), 7.95 s, ends "وهو السميع العليم" |
+| 007179.mp3 | ayah 179 ended at "بل هم أضل"; its last three words "أولئك هم الغافلون" were at the head of 007180 (the cut sat in the pause inside the ayah) | re-cut from the radio master (11257520, 958.25-993.10 s), 34.85 s, ends "أولئك هم الغافلون" |
+| 007180.mp3 | started with the last three words of ayah 179 | re-cut from the radio master (11257520, 993.10-1010.65 s), 17.55 s, starts "ولله الأسماء الحسنى" |
