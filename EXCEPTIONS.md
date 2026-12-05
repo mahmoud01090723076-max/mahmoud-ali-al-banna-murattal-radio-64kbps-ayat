@@ -72,14 +72,16 @@ Speech rose 13.5 dB and the floor rose 12.7 dB together, and after the lift the 
 
 Every file in 014-114 was brought to **-16.0 LUFS** on its own measurement, one gain per file. The true-peak ceiling is **-1.0 dBTP** and **no limiter was used anywhere** in either edition. Where a file's peak reaches the ceiling before its loudness reaches -16.0, the file stops at the ceiling and is listed below.
 
-Method: each file is measured with ffmpeg `ebur128=peak=true` (integrated loudness and true peak), corrected by plain gain, re-encoded at the same bitrate with libmp3lame and the 0.45 LU re-encode compensation applied, then measured again after the encode. **Every number in this section was taken from the live repositories, one measurement per file: all 4,587 files of 014-114 in each edition**, at 128k head `69701c2` and 64k head `b67e5d9`. Nothing here is copied from a lane's log. The 124 files of 027, 029 and 034 that measured above the ceiling were then re-encoded and re-measured on 2026-12-05 (64k audio commit `dc65923`); their rows below and the 64k totals carry that second measurement.
+Method: each file is measured with ffmpeg `ebur128=peak=true` (integrated loudness and true peak), corrected by plain gain, re-encoded at the same bitrate with libmp3lame and the 0.45 LU re-encode compensation applied, then measured again after the encode. **Every number in this section was taken from the live repositories, one measurement per file: all 4,587 files of 014-114 in each edition**, at 128k head `69701c2` and 64k head `b67e5d9`. The 033 and 045 rows come from the 2026-12-05 re-cut, measured one per file on the encoded files that were then pushed at 128k `52a1c27` and 64k `ce9b58e`. Nothing here is copied from a lane's log. The 124 files of 027, 029 and 034 that measured above the ceiling were then re-encoded and re-measured on 2026-12-05 (64k audio commit `dc65923`); their rows below and the 64k totals carry that second measurement.
 
 Totals over the 4,587 files of each edition:
 
 | edition | inside -16.0 +/- 0.5, peak under -1.0 | at the ceiling, inside the band | at the ceiling, short of the band | above the -1.0 dBTP ceiling |
 |---|---|---|---|---|
-| 128k | 4537 | 9 | 41 | 0 |
-| 64k | 4300 | 45 | 242 | 0 |
+| 128k | 4540 | 10 | 37 | 0 |
+| 64k | 4267 | 59 | 261 | 0 |
+
+**033 Al-Ahzab and 045 Al-Jathiyah were re-cut from the radio master on 2026-12-05** (128k `52a1c27`, 64k `ce9b58e`). Their previous files carried islamway ID3 tags and had never been cut from the radio at all, so every join was missing the pause the radio has there: about 2.0 s per join in Al-Ahzab (1424.4 s to 1568.2 s over 73 joins) and 1.6 s in Al-Jathiyah (539.1 s to 595.83 s over 37 joins). The rows below for those two surahs describe the new files; every other surah is unchanged.
 
 ### Per-surah summary
 
@@ -104,7 +106,7 @@ Totals over the 4,587 files of each edition:
 | 030 Ar-Rum | 61 | -16.5 to -15.5 | 0 | 0 | -16.5 to -15.6 | 0 | 0 | 0 |
 | 031 Luqman | 35 | -16.5 to -15.6 | 0 | 0 | -16.5 to -15.5 | 0 | 0 | 0 |
 | 032 As-Sajdah | 31 | -16.8 to -15.5 | 0 | 1 | -16.5 to -15.6 | 0 | 0 | 0 |
-| 033 Al-Ahzab | 74 | -16.5 to -15.5 | 0 | 0 | -16.5 to -15.5 | 0 | 0 | 0 |
+| 033 Al-Ahzab | 74 | -16.0 to -15.9 | 0 | 0 | -18.4 to -15.9 | 37 | 33 | 0 |
 | 034 Saba | 55 | -16.5 to -15.5 | 0 | 0 | -19.3 to -15.9 | 8 | 35 | 0 |
 | 035 Fatir | 46 | -16.5 to -15.5 | 0 | 0 | -16.5 to -15.5 | 0 | 0 | 0 |
 | 036 Ya-Sin | 84 | -17.0 to -15.5 | 0 | 1 | -17.3 to -15.5 | 1 | 2 | 0 |
@@ -116,7 +118,7 @@ Totals over the 4,587 files of each edition:
 | 042 Ash-Shura | 54 | -16.5 to -15.7 | 0 | 0 | -16.5 to -15.6 | 0 | 0 | 0 |
 | 043 Az-Zukhruf | 90 | -16.7 to -15.5 | 0 | 1 | -17.2 to -15.5 | 0 | 1 | 0 |
 | 044 Ad-Dukhan | 60 | -16.6 to -15.5 | 0 | 1 | -17.3 to -15.5 | 0 | 1 | 0 |
-| 045 Al-Jathiyah | 38 | -17.6 to -15.5 | 2 | 5 | -20.5 to -15.8 | 0 | 37 | 0 |
+| 045 Al-Jathiyah | 38 | -16.9 to -15.9 | 2 | 1 | -20.0 to -15.9 | 18 | 23 | 0 |
 | 046 Al-Ahqaf | 36 | -16.5 to -15.5 | 0 | 0 | -16.5 to -15.5 | 0 | 0 | 0 |
 | 047 Muhammad | 39 | -16.5 to -15.6 | 0 | 0 | -16.5 to -15.5 | 0 | 0 | 0 |
 | 048 Al-Fath | 30 | -16.5 to -15.6 | 0 | 0 | -16.5 to -15.5 | 0 | 0 | 0 |
@@ -191,7 +193,7 @@ Totals over the 4,587 files of each edition:
 
 These are the files the peak ceiling kept below -16.5. "Room left" is the gain still available before the peak would pass -1.0 dBTP; "at ceiling" is the loudness that gain would produce; "short" is how far that stays from -16.0. Taking that last fraction would put the peak over the ceiling, and a limiter is not used in this repo, so the file stays where it is.
 
-**128k edition: 41 files**
+**128k edition: 37 files**
 
 | surah | file | LUFS | true peak | room left | at ceiling | short |
 |---|---|---|---|---|---|---|
@@ -266,17 +268,13 @@ These are the files the peak ceiling kept below -16.5. "Room left" is the gain s
 
 | surah | file | LUFS | true peak | room left | at ceiling | short |
 |---|---|---|---|---|---|---|
-| 045 | 045004.mp3 | -17.2 | -1.6 | -0.6 dB | -17.8 | 1.8 |
-| 045 | 045012.mp3 | -17.0 | -1.6 | -0.6 dB | -17.6 | 1.6 |
-| 045 | 045017.mp3 | -17.3 | -1.5 | -0.5 dB | -17.8 | 1.8 |
-| 045 | 045032.mp3 | -17.6 | -1.5 | -0.5 dB | -18.1 | 2.1 |
-| 045 | 045035.mp3 | -16.7 | -1.5 | -0.5 dB | -17.2 | 1.2 |
+| 045 | 045032.mp3 | -16.9 | -1.0 | 0.0 dB | -16.9 | 0.9 |
 
 | surah | file | LUFS | true peak | room left | at ceiling | short |
 |---|---|---|---|---|---|---|
 | 057 | 057002.mp3 | -16.7 | -1.4 | -0.4 dB | -17.1 | 1.1 |
 
-**64k edition: 146 files** (as measured before the 2026-12-05 re-encode; that pass left this edition with 242 peak-bound files. The 96 files it moved are listed with their current measurement in the 64k ceiling section below, and are not repeated here.)
+**64k edition: 165 files** (as measured before the 2026-12-05 re-encode; that pass left this edition with 242 files short of the band, and the 2026-12-05 re-cut of 033 and 045 takes it to 261. The 96 files the re-encode moved are listed with their current measurement in the 64k ceiling section below, and are not repeated here. In the 033 and 045 blocks, 15 of the files are short of the band without quite reaching the ceiling (true peak 0.1 to 1.1 dB below it): the mono encode took their level down after the gain was set.)
 
 | surah | file | LUFS | true peak | room left | at ceiling | short |
 |---|---|---|---|---|---|---|
@@ -429,43 +427,65 @@ These are the files the peak ceiling kept below -16.5. "Room left" is the gain s
 
 | surah | file | LUFS | true peak | room left | at ceiling | short |
 |---|---|---|---|---|---|---|
-| 045 | 045000.mp3 | -19.2 | -1.5 | -0.5 dB | -19.7 | 3.7 |
-| 045 | 045001.mp3 | -17.8 | -1.6 | -0.6 dB | -18.4 | 2.4 |
-| 045 | 045002.mp3 | -18.6 | -1.5 | -0.5 dB | -19.1 | 3.1 |
-| 045 | 045003.mp3 | -17.3 | -1.6 | -0.6 dB | -17.9 | 1.9 |
-| 045 | 045004.mp3 | -20.4 | -1.4 | -0.4 dB | -20.8 | 4.8 |
-| 045 | 045005.mp3 | -19.7 | -1.6 | -0.6 dB | -20.3 | 4.3 |
-| 045 | 045006.mp3 | -18.2 | -1.5 | -0.5 dB | -18.7 | 2.7 |
-| 045 | 045007.mp3 | -17.2 | -1.4 | -0.4 dB | -17.6 | 1.6 |
-| 045 | 045008.mp3 | -19.1 | -1.5 | -0.5 dB | -19.6 | 3.6 |
-| 045 | 045009.mp3 | -17.8 | -1.2 | -0.2 dB | -18.0 | 2.0 |
-| 045 | 045010.mp3 | -18.3 | -1.6 | -0.6 dB | -18.9 | 2.9 |
-| 045 | 045011.mp3 | -19.5 | -1.4 | -0.4 dB | -19.9 | 3.9 |
-| 045 | 045012.mp3 | -20.0 | -1.4 | -0.4 dB | -20.4 | 4.4 |
-| 045 | 045013.mp3 | -19.2 | -1.4 | -0.4 dB | -19.6 | 3.6 |
-| 045 | 045015.mp3 | -17.8 | -1.5 | -0.5 dB | -18.3 | 2.3 |
-| 045 | 045016.mp3 | -18.7 | -1.5 | -0.5 dB | -19.2 | 3.2 |
-| 045 | 045017.mp3 | -20.0 | -1.4 | -0.4 dB | -20.4 | 4.4 |
-| 045 | 045018.mp3 | -17.3 | -1.5 | -0.5 dB | -17.8 | 1.8 |
-| 045 | 045019.mp3 | -17.3 | -1.5 | -0.5 dB | -17.8 | 1.8 |
-| 045 | 045020.mp3 | -17.8 | -1.7 | -0.7 dB | -18.5 | 2.5 |
-| 045 | 045021.mp3 | -18.5 | -1.9 | -0.9 dB | -19.4 | 3.4 |
-| 045 | 045022.mp3 | -18.7 | -1.4 | -0.4 dB | -19.1 | 3.1 |
-| 045 | 045023.mp3 | -18.7 | -1.6 | -0.6 dB | -19.3 | 3.3 |
-| 045 | 045024.mp3 | -19.0 | -1.5 | -0.5 dB | -19.5 | 3.5 |
-| 045 | 045025.mp3 | -19.1 | -1.6 | -0.6 dB | -19.7 | 3.7 |
-| 045 | 045026.mp3 | -19.5 | -1.5 | -0.5 dB | -20.0 | 4.0 |
-| 045 | 045027.mp3 | -17.5 | -1.7 | -0.7 dB | -18.2 | 2.2 |
-| 045 | 045028.mp3 | -19.5 | -1.6 | -0.6 dB | -20.1 | 4.1 |
-| 045 | 045029.mp3 | -20.2 | -1.7 | -0.7 dB | -20.9 | 4.9 |
-| 045 | 045030.mp3 | -17.0 | -1.5 | -0.5 dB | -17.5 | 1.5 |
-| 045 | 045031.mp3 | -19.1 | -1.4 | -0.4 dB | -19.5 | 3.5 |
-| 045 | 045032.mp3 | -20.5 | -1.5 | -0.5 dB | -21.0 | 5.0 |
-| 045 | 045033.mp3 | -17.5 | -1.0 | 0.0 dB | -17.5 | 1.5 |
-| 045 | 045034.mp3 | -17.9 | -1.5 | -0.5 dB | -18.4 | 2.4 |
-| 045 | 045035.mp3 | -19.7 | -1.5 | -0.5 dB | -20.2 | 4.2 |
-| 045 | 045036.mp3 | -17.0 | -1.5 | -0.5 dB | -17.5 | 1.5 |
-| 045 | 045037.mp3 | -18.0 | -1.5 | -0.5 dB | -18.5 | 2.5 |
+| 033 | 033004.mp3 | -17.0 | -1.0 | 0.0 dB | -17.0 | 1.0 |
+| 033 | 033005.mp3 | -16.8 | -1.0 | 0.0 dB | -16.8 | 0.8 |
+| 033 | 033006.mp3 | -16.6 | -1.0 | 0.0 dB | -16.6 | 0.6 |
+| 033 | 033007.mp3 | -17.3 | -1.0 | 0.0 dB | -17.3 | 1.3 |
+| 033 | 033011.mp3 | -17.1 | -1.2 | -0.2 dB | -17.3 | 1.3 |
+| 033 | 033012.mp3 | -17.3 | -1.4 | -0.4 dB | -17.7 | 1.7 |
+| 033 | 033018.mp3 | -16.7 | -1.2 | -0.2 dB | -16.9 | 0.9 |
+| 033 | 033019.mp3 | -16.6 | -1.0 | 0.0 dB | -16.6 | 0.6 |
+| 033 | 033020.mp3 | -18.0 | -1.0 | 0.0 dB | -18.0 | 2.0 |
+| 033 | 033021.mp3 | -17.4 | -1.1 | -0.1 dB | -17.5 | 1.5 |
+| 033 | 033022.mp3 | -16.7 | -1.5 | -0.5 dB | -17.2 | 1.2 |
+| 033 | 033023.mp3 | -16.6 | -1.0 | 0.0 dB | -16.6 | 0.6 |
+| 033 | 033024.mp3 | -16.7 | -1.0 | 0.0 dB | -16.7 | 0.7 |
+| 033 | 033026.mp3 | -17.2 | -1.0 | 0.0 dB | -17.2 | 1.2 |
+| 033 | 033028.mp3 | -16.7 | -1.0 | 0.0 dB | -16.7 | 0.7 |
+| 033 | 033029.mp3 | -17.9 | -1.0 | 0.0 dB | -17.9 | 1.9 |
+| 033 | 033031.mp3 | -16.8 | -1.0 | 0.0 dB | -16.8 | 0.8 |
+| 033 | 033033.mp3 | -17.4 | -1.0 | 0.0 dB | -17.4 | 1.4 |
+| 033 | 033036.mp3 | -16.7 | -1.0 | 0.0 dB | -16.7 | 0.7 |
+| 033 | 033037.mp3 | -17.0 | -1.0 | 0.0 dB | -17.0 | 1.0 |
+| 033 | 033039.mp3 | -16.9 | -1.0 | 0.0 dB | -16.9 | 0.9 |
+| 033 | 033042.mp3 | -16.6 | -1.4 | -0.4 dB | -17.0 | 1.0 |
+| 033 | 033043.mp3 | -16.8 | -1.0 | 0.0 dB | -16.8 | 0.8 |
+| 033 | 033044.mp3 | -17.6 | -1.0 | 0.0 dB | -17.6 | 1.6 |
+| 033 | 033049.mp3 | -17.3 | -1.0 | 0.0 dB | -17.3 | 1.3 |
+| 033 | 033050.mp3 | -18.4 | -1.0 | 0.0 dB | -18.4 | 2.4 |
+| 033 | 033051.mp3 | -17.5 | -1.0 | 0.0 dB | -17.5 | 1.5 |
+| 033 | 033052.mp3 | -16.8 | -1.0 | 0.0 dB | -16.8 | 0.8 |
+| 033 | 033053.mp3 | -16.9 | -1.0 | 0.0 dB | -16.9 | 0.9 |
+| 033 | 033054.mp3 | -16.7 | -1.4 | -0.4 dB | -17.1 | 1.1 |
+| 033 | 033055.mp3 | -16.8 | -1.0 | 0.0 dB | -16.8 | 0.8 |
+| 033 | 033059.mp3 | -16.7 | -1.0 | 0.0 dB | -16.7 | 0.7 |
+| 033 | 033060.mp3 | -17.1 | -1.0 | 0.0 dB | -17.1 | 1.1 |
+
+| surah | file | LUFS | true peak | room left | at ceiling | short |
+|---|---|---|---|---|---|---|
+| 045 | 045002.mp3 | -17.5 | -1.0 | 0.0 dB | -17.5 | 1.5 |
+| 045 | 045004.mp3 | -18.7 | -1.6 | -0.6 dB | -19.3 | 3.3 |
+| 045 | 045005.mp3 | -19.0 | -1.0 | 0.0 dB | -19.0 | 3.0 |
+| 045 | 045007.mp3 | -16.7 | -1.0 | 0.0 dB | -16.7 | 0.7 |
+| 045 | 045010.mp3 | -16.8 | -1.0 | 0.0 dB | -16.8 | 0.8 |
+| 045 | 045011.mp3 | -17.1 | -1.1 | -0.1 dB | -17.2 | 1.2 |
+| 045 | 045012.mp3 | -18.5 | -1.0 | 0.0 dB | -18.5 | 2.5 |
+| 045 | 045013.mp3 | -17.6 | -1.1 | -0.1 dB | -17.7 | 1.7 |
+| 045 | 045016.mp3 | -16.9 | -1.0 | 0.0 dB | -16.9 | 0.9 |
+| 045 | 045017.mp3 | -18.6 | -2.1 | -1.1 dB | -19.7 | 3.7 |
+| 045 | 045021.mp3 | -16.7 | -1.0 | 0.0 dB | -16.7 | 0.7 |
+| 045 | 045022.mp3 | -17.4 | -1.0 | 0.0 dB | -17.4 | 1.4 |
+| 045 | 045023.mp3 | -17.0 | -1.0 | 0.0 dB | -17.0 | 1.0 |
+| 045 | 045024.mp3 | -17.4 | -1.1 | -0.1 dB | -17.5 | 1.5 |
+| 045 | 045025.mp3 | -16.9 | -1.0 | 0.0 dB | -16.9 | 0.9 |
+| 045 | 045026.mp3 | -17.6 | -1.2 | -0.2 dB | -17.8 | 1.8 |
+| 045 | 045028.mp3 | -17.5 | -1.0 | 0.0 dB | -17.5 | 1.5 |
+| 045 | 045029.mp3 | -17.3 | -1.0 | 0.0 dB | -17.3 | 1.3 |
+| 045 | 045031.mp3 | -17.3 | -1.0 | 0.0 dB | -17.3 | 1.3 |
+| 045 | 045032.mp3 | -20.0 | -1.1 | -0.1 dB | -20.1 | 4.1 |
+| 045 | 045034.mp3 | -16.6 | -1.1 | -0.1 dB | -16.7 | 0.7 |
+| 045 | 045035.mp3 | -18.7 | -1.0 | 0.0 dB | -18.7 | 2.7 |
+| 045 | 045037.mp3 | -16.7 | -1.0 | 0.0 dB | -16.7 | 0.7 |
 
 | surah | file | LUFS | true peak | room left | at ceiling | short |
 |---|---|---|---|---|---|---|
@@ -479,7 +499,7 @@ These are the files the peak ceiling kept below -16.5. "Room left" is the gain s
 
 These reached the ceiling but landed inside the +/- 0.5 band, so they are in spec; they are listed because the ceiling, not the target, set their final level.
 
-**128k edition: 9 files**
+**128k edition: 8 files**
 
 | surah | file | LUFS | true peak |
 |---|---|---|---|
@@ -489,11 +509,10 @@ These reached the ceiling but landed inside the +/- 0.5 band, so they are in spe
 | 026 | 026058.mp3 | -16.2 | -1.1 |
 | 026 | 026063.mp3 | -16.5 | -1.1 |
 | 027 | 027060.mp3 | -16.4 | -1.1 |
-| 045 | 045005.mp3 | -16.5 | -1.0 |
-| 045 | 045029.mp3 | -16.4 | -1.0 |
+| 045 | 045005.mp3 | -16.2 | -1.0 |
 | 079 | 079041.mp3 | -16.2 | -1.0 |
 
-**64k edition: 29 files** (before the 2026-12-05 re-encode; 45 after it, the 16 extra being re-encoded files that now sit at the ceiling inside the band.)
+**64k edition: 29 files** (before the 2026-12-05 re-encode; 45 after it, the 16 extra being re-encoded files that now sit at the ceiling inside the band. The 2026-12-05 re-cut of 033 and 045 adds 14 more, for 59.)
 
 | surah | file | LUFS | true peak |
 |---|---|---|---|
@@ -523,8 +542,22 @@ These reached the ceiling but landed inside the +/- 0.5 band, so they are in spe
 | 029 | 029056.mp3 | -16.3 | -1.1 |
 | 029 | 029058.mp3 | -16.5 | -1.0 |
 | 029 | 029068.mp3 | -16.5 | -1.1 |
+| 033 | 033002.mp3 | -16.3 | -1.0 |
+| 033 | 033003.mp3 | -16.0 | -1.0 |
+| 033 | 033014.mp3 | -16.5 | -1.0 |
+| 033 | 033016.mp3 | -16.0 | -1.0 |
+| 033 | 033032.mp3 | -16.2 | -1.0 |
+| 033 | 033035.mp3 | -16.0 | -1.0 |
+| 033 | 033040.mp3 | -16.4 | -1.0 |
+| 033 | 033046.mp3 | -16.1 | -1.0 |
+| 033 | 033057.mp3 | -16.5 | -1.0 |
+| 033 | 033066.mp3 | -16.4 | -1.0 |
+| 033 | 033071.mp3 | -16.0 | -1.0 |
 | 036 | 036031.mp3 | -16.2 | -1.1 |
 | 040 | 040082.mp3 | -16.4 | -1.0 |
+| 045 | 045006.mp3 | -16.4 | -1.0 |
+| 045 | 045014.mp3 | -16.0 | -1.0 |
+| 045 | 045030.mp3 | -16.0 | -1.0 |
 | 049 | 049007.mp3 | -16.2 | -1.1 |
 
 ### 64k files above the -1.0 dBTP ceiling (fixed 2026-12-05)
@@ -674,7 +707,7 @@ Full list, before (as measured in the pass that first recorded them) and after t
 
 ### How this compares with the lanes' own peak-bound lists
 
-The 014-035 lane's lists (92 files in 128k, 196 in 64k) count every file whose gain was capped by the ceiling at correction time, including files that ended inside the band. Measured now, that range holds 27 files short of the band in 128k and 51 in 64k (147 in 64k after the 2026-12-05 re-encode of 027, 029 and 034). On every file the two lists share, this measurement agrees with the lane's post-encode figure to within 0.35 LU; where the lists differ it is scope, not numbers. The same check against the other lanes' final counts matches exactly: 036-060 reported 14 short files in 128k and 95 in 64k, and this measurement finds 14 and 95; 061-085 and 086-114 reported none, and this measurement finds none in either edition.
+The 014-035 lane's lists (92 files in 128k, 196 in 64k) count every file whose gain was capped by the ceiling at correction time, including files that ended inside the band. Measured now, that range holds 27 files short of the band in 128k and 51 in 64k (147 in 64k after the 2026-12-05 re-encode of 027, 029 and 034). On every file the two lists share, this measurement agrees with the lane's post-encode figure to within 0.35 LU; where the lists differ it is scope, not numbers. The same check against the other lanes' final counts matches exactly: 036-060 reported 14 short files in 128k and 95 in 64k, and this measurement found 14 and 95 before the 2026-12-05 re-cut of 045, which takes that range to 10 in 128k and 114 in 64k; 061-085 and 086-114 reported none, and this measurement finds none in either edition.
 
 ### Notes on the 014-114 pass
 
